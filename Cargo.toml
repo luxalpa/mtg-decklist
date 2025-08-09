@@ -3,4 +3,11 @@ name = "mtg-decklist"
 version = "0.1.0"
 edition = "2024"
 
+[lib]
+
 [dependencies]
+thiserror = "2.0.12"
+regex = "1.11.1"
+
+[dev-dependencies]
+dedent = "0.1.1"
